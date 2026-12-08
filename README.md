@@ -1,13 +1,13 @@
 Hi there 👋
 ===========
 
-Panutphon Sabaitae (POD)
+Panutphon Sabaitae (Jaowniay)
 ------------------------
 
 Computer Engineering student · 69-CED Cyber Security
 
 - 🎓 **รหัสนักศึกษา:** 6702041610193
-- 👤 **ชื่อ-นามสกุล:** Panutphon Sabaitae (ชื่อเล่น: POD)
+- 👤 **ชื่อ-นามสกุล:** Panutphon Sabaitae (ชื่อเล่น: เจ้านาย / Jaowniay)
 - 🎮 **งานอดิเรก:** เล่นเกม, ออกกำลังกาย
 - 🧠 **สิ่งที่สนใจ:** Web Development, AI / Automation, Video / Content Creation
 - 🚀 **ความคาดหวังในวิชานี้:** เข้าใจหลักการความปลอดภัยไซเบอร์ (CIA Triad, ภัยคุกคามและช่องโหว่ที่พบบ่อย), ใช้ Git/GitHub ได้คล่อง และนำความรู้ไปออกแบบเว็บและระบบ AI ที่ปลอดภัยได้จริง
